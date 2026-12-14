@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.0",
+    "version":  "2.3.1",
     "url":  "https://github.com/ahoraw/ts-unblocker/releases/latest/download/TS-Unblocker.exe",
-    "sha256":  "3CB73AB441626EEB2AFB4A16F6AB77A6E33A7710D1E5E4E7FC89A1D70EDB39FF",
-    "notes":  "نسخه 2.3: بعد از فعال‌سازی، TeamSpeak به‌طور خودکار بسته و دوباره باز می‌شود."
+    "sha256":  "398E4EC4392B3EF17E3C2586066A8B6AF5B1765AFB0C829CDD58ECACEC1B3884",
+    "notes":  "نسخه 2.3.1: رفع نمایش خطای بررسی خودکار آپدیت."
 }
