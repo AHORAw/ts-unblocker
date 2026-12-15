@@ -1,6 +1,6 @@
 {
-    "version":  "2.3.1",
+    "version":  "2.3.2",
     "url":  "https://github.com/ahoraw/ts-unblocker/releases/latest/download/TS-Unblocker.exe",
-    "sha256":  "398E4EC4392B3EF17E3C2586066A8B6AF5B1765AFB0C829CDD58ECACEC1B3884",
-    "notes":  "نسخه 2.3.1: رفع نمایش خطای بررسی خودکار آپدیت."
+    "sha256":  "4A1477A6D32486A4C15BFEC65609969953382810343C39ABB36FD520B43D19D1",
+    "notes":  "نسخه 2.3.2: نمایش کامل شماره نسخه در برنامه و پنجره آپدیت."
 }
